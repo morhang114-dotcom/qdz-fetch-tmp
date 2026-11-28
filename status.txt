@@ -1,0 +1,8 @@
+http_code=403
+size=501
+<HTML><HEAD>
+<TITLE>Access Denied</TITLE>
+</HEAD><BODY>
+<H1>Access Denied</H1>
+ 
+You don't have permission to access "http&#58;&#47;&#47;download&#46;altera&#46;com&#47;akdlm&#47;software&#47;acdsinst
