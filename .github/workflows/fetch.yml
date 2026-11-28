@@ -1,0 +1,20 @@
+name: fetch-qdz
+on: push
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download
+        run: |
+          curl -fL --retry 3 -o max_web-13.0.1.232.qdz "https://download.altera.com/akdlm/software/acdsinst/13.0sp1/232/ib_installers/max_web-13.0.1.232.qdz"
+          ls -l max_web-13.0.1.232.qdz
+      - name: Commit
+        run: |
+          git config user.email "bot@example.com"
+          git config user.name "bot"
+          git add max_web-13.0.1.232.qdz
+          git commit -m "add qdz"
+          git push
